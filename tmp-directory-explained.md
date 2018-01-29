@@ -1,5 +1,4 @@
 ## 1. `tmp/`
-
 The `tmp` directory contains folders for storing _data_ and _information_ output by the program. It also contains a _projects_ folder, which contains configuration and state files for each individual project. The current layout of the `tmp` directory is as follows:
 
 ```
