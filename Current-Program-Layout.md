@@ -1,4 +1,3 @@
-# WORK IN PROGRESS...
 
 # Scrape-Util Layout
 
